@@ -1,0 +1,19 @@
+Mazia,Bedadeti,GO_terms,Description,GO_aspect
+2,7,"GO:0006355,GO:0032583,GO:0045449,GO:0061019",Regulation of DNA-templated transcription,Biological process
+2,4,"GO:0005975,GO:0044261,GO:0044723",Carbohydrate metabolic process,Biological process
+2,0,GO:0015074,DNA integration,Biological process
+1,5,"GO:0007165,GO:0023014,GO:0023015,GO:0023016,GO:0023033,GO:0023045",Signal transduction,Biological process
+1,1,"GO:0009058,GO:0044274,GO:0044711",Biosynthetic process,Biological process
+0,8,"GO:0055085,GO:0090662",Transmembrane transport,Biological process
+0,5,GO:0016310,Phosphorylation,Biological process
+0,5,GO:0000160,Phosphorelay Signal transduction system,Biological process
+0,3,"GO:0006519,GO:0006520",Amino acid metabolic process,Biological process
+0,3,"GO:0006096,GO:0019641,GO:0019642",Glycolytic process,Biological process
+0,2,GO:0019346,Transsulfuration,Biological process
+0,2,GO:0006094,Gluconeogenesis,Biological process
+0,2,GO:0006749,Glutathione metabolic process,Biological process
+0,2,GO:0016226,Iron-sulfur cluster assembly,Biological process
+0,2,GO:0006508,Proteolysis,Biological process
+0,2,GO:0008033,tRNA processing,Biological process
+0,1,"GO:0001121,GO:0006350,GO:0006351,GO:0061018,GO:0061022",DNA-templated transcription,Biological process
+0,1,"GO:0006313,GO:0006317,GO:0006318",DNA transposition,Biological process

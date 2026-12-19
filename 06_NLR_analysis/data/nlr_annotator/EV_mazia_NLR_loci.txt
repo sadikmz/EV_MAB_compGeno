@@ -1,0 +1,64 @@
+Contig_244	Contig_244_nlr_1	complete	314064	317161	+	17,16,1,6,4,5,10,3,12,2,8,7,9,19,11,11,11,11,11,11
+Contig_244	Contig_244_nlr_2	complete	143437	146167	-	17,16,1,6,4,5,3,12,2,8,7,9,19,11,11,11
+Contig_240	Contig_240_nlr_1	complete	7769	11921	-	17,16,1,6,4,5,10,3,12,2,8,7,9,11,9,19,11,11,11,11,11,11,11,11,11,11,11,11
+Contig_3681	Contig_3681_nlr_1	complete (pseudogene)	3482	5058	-	1,6,4,5,10,3,12,2,8,7,9,9,9,11
+Contig_3679	Contig_3679_nlr_1	complete (pseudogene)	6765	8927	+	1,6,4,5,10,3,12,2,8,7,9,9,9,11,11
+Contig_229	Contig_229_nlr_1	complete (pseudogene)	66099	68134	-	1,6,10,3,12,2,7,11,9,9,11,11,11,11,11
+Contig_224	Contig_224_nlr_1	complete	453936	457182	+	16,1,5,10,3,2,7,9,9,11,11,9,11,11,11,9,11,11,11,11
+Contig_584	Contig_584_nlr_1	partial	207755	209381	+	17,2,8,7,11,11,19,11
+Contig_213	Contig_213_nlr_1	partial	296299	296953	-	1,6,4,5,3
+Contig_213	Contig_213_nlr_2	complete	290922	293364	-	1,6,4,5,10,3,2,7,9,11,9,9,11,11,11,11
+Contig_205	Contig_205_nlr_1	complete (pseudogene)	81299	84474	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,9,11,11,11,9,11,11,11,20
+Contig_1461	Contig_1461_nlr_1	partial (pseudogene)	4401	4719	-	10,3,12,2
+Contig_510	Contig_510_nlr_1	complete	115190	117560	-	16,1,6,4,5,10,3,12,2,8,7,9,9,9,11
+Contig_5660	Contig_5660_nlr_1	complete	540	3474	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,11,9,11,11,19,11,11
+Contig_831	Contig_831_nlr_1	partial (pseudogene)	49508	49786	+	6,4,5
+Contig_2385	Contig_2385_nlr_1	complete	18097	21091	-	16,1,6,5,10,3,12,2,8,7,9,9,11,11,11,11,11,11,11,11,11
+Contig_367	Contig_367_nlr_1	complete (pseudogene)	134683	136310	-	1,4,5,10,3,11,9,11,19,11
+Contig_349	Contig_349_nlr_1	complete	130437	132435	+	1,5,10,3,12,2,11,9,9,11,11,11,11
+Contig_349	Contig_349_nlr_2	complete	263549	266621	+	17,16,1,6,4,5,3,12,2,8,7,9,19,11,11,11,11
+Contig_24520	Contig_24520_nlr_1	partial	477	1173	-	6,4,5,10,3,12,2
+Contig_17440	Contig_17440_nlr_1	partial	106	643	-	4,5,10,3,12,2
+Contig_4	Contig_4_nlr_1	complete	330089	332777	+	16,1,6,4,5,10,3,12,2,8,7,9,9,11,19,11,11
+Contig_676	Contig_676_nlr_1	complete (pseudogene)	151762	154746	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,11,19,11,11,11,9,11,11,11
+Contig_994	Contig_994_nlr_1	complete	59482	62218	-	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,9,11,11,11
+Contig_2949	Contig_2949_nlr_1	complete	6568	8719	+	1,4,5,10,3,12,2,7,9,9,9,11,11,11,11,11,11
+Contig_920	Contig_920_nlr_1	complete (pseudogene)	7146	8175	-	1,6,4,10,12,2,8,9,9
+Contig_4649	Contig_4649_nlr_1	partial (pseudogene)	1164	2606	+	17,16,1,6,4,5,3,2,8,7
+Contig_4642	Contig_4642_nlr_1	partial (pseudogene)	1183	2626	+	17,16,1,6,4,5,3,2,8,7
+Contig_119	Contig_119_nlr_1	complete	63834	66720	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,19,9,11,11
+Contig_119	Contig_119_nlr_2	complete	71600	74555	-	16,1,6,4,5,10,3,12,2,8,7,9,9,11,19,11,11,11,11,11,11
+Contig_116	Contig_116_nlr_1	complete (pseudogene)	306834	309884	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,11,11,11
+Contig_116	Contig_116_nlr_2	complete (pseudogene)	296142	299282	-	17,16,1,6,4,5,3,12,2,8,7,11,11,9,11,11,11,11,11,11
+Contig_1023	Contig_1023_nlr_1	complete	41294	44447	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,19,11,11,11,11,11,11,11,11,11,11
+Contig_104	Contig_104_nlr_1	partial (pseudogene)	61790	64754	+	16,4,5,10,12,2,8,7,11,11,11,11,11,11,11,11,11
+Contig_465	Contig_465_nlr_1	partial (pseudogene)	5111	6605	-	10,3,12,8,7,9
+Contig_48	Contig_48_nlr_1	complete	43515	46677	-	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,9,11,11,11,11,11,11
+Contig_47	Contig_47_nlr_1	complete	606827	609292	+	17,1,6,4,5,10,3,12,2,8,7,9,9,9,11,11,11
+Contig_44	Contig_44_nlr_1	partial (pseudogene)	1002292	1002624	+	4,5,10,2
+Contig_44	Contig_44_nlr_2	complete	1005969	1008540	+	16,1,6,4,5,3,12,2,8,7,9,19,11,11
+Contig_39	Contig_39_nlr_1	partial (pseudogene)	766541	768230	+	17,1,6,4,5,10,3
+Contig_39	Contig_39_nlr_2	partial (pseudogene)	775811	778480	+	16,4,5,3,12,2,8,7,9,9,11,19,11,11,11
+Contig_39	Contig_39_nlr_3	complete	762969	766485	-	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,9,19,11,11,11,11,11,11,11,11
+Contig_37	Contig_37_nlr_1	partial (pseudogene)	23262	26254	+	6,4,5,10,3,12,2,8,9,9,11,19,11,11,11,11,11
+Contig_37	Contig_37_nlr_2	complete	50220	53310	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,19,11,11,11,11,11,11
+Contig_37	Contig_37_nlr_3	partial (pseudogene)	40249	43026	-	10,3,12,2,8,7,9,9,11
+Contig_36	Contig_36_nlr_1	complete	174306	176202	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,9
+Contig_23	Contig_23_nlr_1	complete	828118	831451	+	1,4,10,3,2,8,7,9,11,11,11,11,11
+Contig_23	Contig_23_nlr_2	complete	1060193	1062200	+	1,5,3,12,2,7,11,9,9,11,11,11,11
+Contig_439	Contig_439_nlr_1	complete	18508	20899	-	16,1,6,4,5,10,3,12,2,8,7,9,9,9,11
+Contig_799	Contig_799_nlr_1	complete	98322	100997	-	17,16,1,6,4,5,3,12,2,8,7,9,9,20
+Contig_437	Contig_437_nlr_1	complete (pseudogene)	96651	98705	-	17,16,1,6,4,5,3,12,2,8,7,9,9,11,9,20
+Contig_18	Contig_18_nlr_1	complete	1033733	1035734	+	1,6,4,5,10,3,12,2,11,9,9,11,11,11,11,11
+Contig_18	Contig_18_nlr_2	complete	760778	764123	-	17,16,1,6,4,5,10,3,12,2,8,7,9,9,9,11,19,11,11,11,11,11,11,11,11,11
+Contig_433	Contig_433_nlr_1	complete	90933	96740	+	16,1,6,4,5,10,3,12,2,8,7,9,9,19,11,11,11,19,11,11,11,11,11,11
+Contig_15	Contig_15_nlr_1	complete (pseudogene)	1295305	1300337	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,9,9,11,11,11,19
+Contig_14	Contig_14_nlr_1	complete	216437	219089	+	14,1,6,4,5,10,3,2,8,7,11,9,9,11,11,11,11,11,11
+Contig_413	Contig_413_nlr_1	complete	236001	238857	-	16,1,6,4,5,10,3,12,2,8,7,9,9,11,19,11,11,11
+Contig_1323	Contig_1323_nlr_1	complete (pseudogene)	51350	55118	-	17,16,1,6,4,5,3,12,2,8,7,9,9,11,11,11,11,11,11
+Contig_407	Contig_407_nlr_1	complete	99418	101965	-	17,16,1,6,4,5,10,3,12,2,8,7,9,9,9,11,11
+Contig_5212	Contig_5212_nlr_1	complete	537	4186	+	17,16,1,6,4,5,10,3,12,2,8,7,9,9,11,11,9,11,11,19,11,11,11
+Contig_15695	Contig_15695_nlr_1	partial	24	1330	-	17,16,1,6,4,10,3,12,2
+Contig_15694	Contig_15694_nlr_1	partial	24	1330	-	17,16,1,6,4,10,3,12,2
+Contig_1647	Contig_1647_nlr_1	complete	7575	8798	-	1,6,4,5,10,3,2,8,9
+Contig_6607	Contig_6607_nlr_1	partial (pseudogene)	3629	4633	+	12,2,8

@@ -1,0 +1,23 @@
+# Figure 6 - GO Terms for Species-Specific Genes
+# Panel A: Enset-specific genes | Panel B: Banana-specific genes
+# Edit values as needed and regenerate figure
+
+## Panel A - Enset-specific genes
+GO_Term_Biological_Process	Mazia	Bedadeti
+DNA integration	2
+Carbohydrate metabolic process	4
+DNA-templated transcriptional regulation	7
+
+## Panel B - Banana-specific genes (absent in enset)
+GO_Term_Biological_Process	MA	MB
+Disease response	24	8
+Regulation of DNA-templated transcription	19	12
+Protein phosphorylation	18	10
+Abscisic acid-activated signalling pathway	4	4
+Tricarboxylic acid cycle	3	1
+
+## Summary Statistics
+Metric	MA	MB	Mazia	Bedadeti
+Total species-specific genes	875	615	2747	1104
+Genes with GO-term annotations	314	413
+Percent with GO-terms	35.90%	67.15%
